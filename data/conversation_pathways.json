@@ -1,0 +1,885 @@
+{
+  "version": 2,
+  "pathways": [
+    {
+      "id": "usl",
+      "title": "Universal Social Levy",
+      "triggers": [
+        "usl",
+        "universal social levy",
+        "social levy",
+        "self employed levy",
+        "contribución social universal",
+        "gravamen social",
+        "trabajador por cuenta propia usl",
+        "全民社会征费",
+        "社会征费",
+        "自雇 usl"
+      ],
+      "actions": [
+        {
+          "id": "usl-estimate",
+          "kind": "tax_estimate",
+          "label": "Estimate my USL",
+          "prompt": "Help me estimate my Universal Social Levy.",
+          "keywords": [
+            "estimate",
+            "calculate",
+            "how much",
+            "estimación",
+            "calcular",
+            "cuánto",
+            "估算",
+            "计算",
+            "多少"
+          ]
+        },
+        {
+          "id": "usl-form",
+          "kind": "quick_prompt",
+          "label": "Which USL form do I need?",
+          "prompt": "Which USL form should I use for my situation and what is it for?",
+          "keywords": [
+            "form",
+            "employee form",
+            "self employed form",
+            "formulario",
+            "empleado",
+            "cuenta propia",
+            "表格",
+            "雇员",
+            "自雇"
+          ]
+        },
+        {
+          "id": "usl-deadline",
+          "kind": "quick_prompt",
+          "label": "USL payment and deadline",
+          "prompt": "When is USL due, how is it paid, and what should I have ready?",
+          "keywords": [
+            "deadline",
+            "due",
+            "pay",
+            "payment",
+            "fecha límite",
+            "vence",
+            "pagar",
+            "截止",
+            "到期",
+            "付款"
+          ]
+        },
+        {
+          "id": "usl-human",
+          "kind": "live_chat",
+          "label": "Ask IRD staff",
+          "prompt": "I need help from an IRD officer about USL.",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "gst",
+      "title": "Goods and Services Tax",
+      "triggers": [
+        "gst",
+        "goods and services tax",
+        "general services tax",
+        "gst return",
+        "gst registration",
+        "deregister gst",
+        "impuesto sobre bienes y servicios",
+        "declaración gst",
+        "registro gst",
+        "cancelar gst",
+        "商品与服务税",
+        "gst 申报",
+        "gst 注册",
+        "取消 gst"
+      ],
+      "actions": [
+        {
+          "id": "gst-register",
+          "kind": "quick_prompt",
+          "label": "Register for GST",
+          "prompt": "Walk me through GST registration and show the relevant registration form.",
+          "keywords": [
+            "register for gst",
+            "gst registration",
+            "registro gst",
+            "gst 注册",
+            "register",
+            "registration",
+            "registrar",
+            "registro",
+            "注册",
+            "登记"
+          ]
+        },
+        {
+          "id": "gst-return",
+          "kind": "quick_prompt",
+          "label": "File a GST return",
+          "prompt": "Walk me through filing a GST return and show the relevant return form.",
+          "keywords": [
+            "file",
+            "return",
+            "submit",
+            "declaration",
+            "presentar",
+            "declaración",
+            "申报",
+            "提交"
+          ]
+        },
+        {
+          "id": "gst-cancel",
+          "kind": "quick_prompt",
+          "label": "Cancel GST registration",
+          "prompt": "How do I cancel or deregister a GST registration and which form should I use?",
+          "keywords": [
+            "cancel gst registration",
+            "deregister gst",
+            "取消 gst 注册",
+            "cancel",
+            "deregister",
+            "cancellation",
+            "close gst",
+            "cancelar",
+            "dar de baja",
+            "注销",
+            "取消"
+          ]
+        },
+        {
+          "id": "gst-pay",
+          "kind": "quick_prompt",
+          "label": "GST payment options",
+          "prompt": "How can I pay GST and what information should I have ready?",
+          "keywords": [
+            "pay",
+            "payment",
+            "pagar",
+            "pago",
+            "付款",
+            "缴纳"
+          ]
+        },
+        {
+          "id": "gst-human",
+          "kind": "live_chat",
+          "label": "Ask IRD staff",
+          "prompt": "I need help from an IRD officer about GST.",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "property-tax",
+      "title": "Property Tax",
+      "triggers": [
+        "property tax",
+        "land tax",
+        "property objection",
+        "property assessment",
+        "house tax",
+        "impuesto sobre la propiedad",
+        "impuesto de propiedad",
+        "objeción de propiedad",
+        "房产税",
+        "物业税",
+        "房产异议"
+      ],
+      "actions": [
+        {
+          "id": "property-pay",
+          "kind": "quick_prompt",
+          "label": "Pay Property Tax",
+          "prompt": "How can I pay Property Tax and what should I have ready?",
+          "keywords": [
+            "pay",
+            "payment",
+            "pagar",
+            "pago",
+            "付款",
+            "缴税"
+          ]
+        },
+        {
+          "id": "property-objection",
+          "kind": "quick_prompt",
+          "label": "I want to object",
+          "prompt": "How do I make a Property Tax objection and which form should I use?",
+          "keywords": [
+            "object",
+            "objection",
+            "wrong assessment",
+            "appeal",
+            "objeción",
+            "apelar",
+            "异议",
+            "上诉",
+            "评估错误"
+          ]
+        },
+        {
+          "id": "property-deadline",
+          "kind": "quick_prompt",
+          "label": "Property Tax deadlines",
+          "prompt": "What are the current Property Tax deadlines and what happens if payment is late?",
+          "keywords": [
+            "deadline",
+            "due",
+            "late",
+            "penalty",
+            "fecha límite",
+            "vence",
+            "mora",
+            "截止",
+            "到期",
+            "逾期"
+          ]
+        },
+        {
+          "id": "property-human",
+          "kind": "live_chat",
+          "label": "Ask IRD staff",
+          "prompt": "I need help from an IRD officer about my Property Tax matter.",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "business-licence",
+      "title": "Business Registration & Licensing",
+      "triggers": [
+        "business licence",
+        "business license",
+        "register a business",
+        "business registration",
+        "start a business",
+        "renew business",
+        "close business",
+        "licencia comercial",
+        "registrar un negocio",
+        "registro de negocio",
+        "renovar negocio",
+        "cerrar negocio",
+        "营业执照",
+        "注册企业",
+        "企业注册",
+        "续期营业执照",
+        "关闭企业"
+      ],
+      "actions": [
+        {
+          "id": "business-new",
+          "kind": "quick_prompt",
+          "label": "Register a new business",
+          "prompt": "Walk me through registering a new business and getting the correct business licence form.",
+          "keywords": [
+            "new",
+            "start",
+            "register",
+            "registration",
+            "nuevo",
+            "iniciar",
+            "registrar",
+            "新",
+            "开始",
+            "注册"
+          ]
+        },
+        {
+          "id": "business-renew",
+          "kind": "quick_prompt",
+          "label": "Renew my business licence",
+          "prompt": "How do I renew an existing business licence and which form should I use?",
+          "keywords": [
+            "renew",
+            "renewal",
+            "renovar",
+            "renovación",
+            "续期",
+            "更新"
+          ]
+        },
+        {
+          "id": "business-close",
+          "kind": "quick_prompt",
+          "label": "Close a business",
+          "prompt": "What do I need to do with IRD when closing a business, and which form should I use?",
+          "keywords": [
+            "close",
+            "closure",
+            "stop business",
+            "cerrar",
+            "cierre",
+            "关闭",
+            "停业"
+          ]
+        },
+        {
+          "id": "business-human",
+          "kind": "live_chat",
+          "label": "Ask IRD staff",
+          "prompt": "I need help from an IRD officer about a business licence.",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "vehicle-licence",
+      "title": "Vehicle & Driver Licensing",
+      "triggers": [
+        "vehicle licence",
+        "vehicle license",
+        "driver licence",
+        "driver license",
+        "drivers licence",
+        "renew vehicle",
+        "vehicle registration",
+        "transfer vehicle",
+        "temporary driver",
+        "transfer car",
+        "car transfer",
+        "car registration",
+        "renew car",
+        "driver renewal",
+        "licencia de vehículo",
+        "licencia de conducir",
+        "renovar vehículo",
+        "registro de vehículo",
+        "transferir vehículo",
+        "车辆牌照",
+        "驾驶执照",
+        "续期车辆",
+        "车辆登记",
+        "车辆过户"
+      ],
+      "actions": [
+        {
+          "id": "vehicle-renew",
+          "kind": "quick_prompt",
+          "label": "Renew a vehicle licence",
+          "prompt": "Walk me through renewing a vehicle licence and show the relevant form if one is needed.",
+          "keywords": [
+            "renew",
+            "renewal",
+            "expire",
+            "renovar",
+            "renovación",
+            "vencida",
+            "续期",
+            "到期"
+          ]
+        },
+        {
+          "id": "vehicle-transfer",
+          "kind": "quick_prompt",
+          "label": "Transfer a vehicle",
+          "prompt": "How do I transfer a vehicle and which form should I use?",
+          "keywords": [
+            "transfer",
+            "sell car",
+            "bought car",
+            "transferir",
+            "vender",
+            "compré",
+            "过户",
+            "出售",
+            "购买"
+          ]
+        },
+        {
+          "id": "vehicle-register",
+          "kind": "quick_prompt",
+          "label": "Register a vehicle",
+          "prompt": "How do I register a vehicle with IRD and which form should I use?",
+          "keywords": [
+            "register",
+            "registration",
+            "new vehicle",
+            "registrar",
+            "registro",
+            "vehículo nuevo",
+            "登记",
+            "注册",
+            "新车"
+          ]
+        },
+        {
+          "id": "driver-help",
+          "kind": "quick_prompt",
+          "label": "Driver licence help",
+          "prompt": "What do I need for a new, renewed, or temporary driver's licence?",
+          "keywords": [
+            "driver",
+            "driving",
+            "temporary",
+            "conducir",
+            "conductor",
+            "temporal",
+            "驾驶",
+            "临时"
+          ]
+        },
+        {
+          "id": "vehicle-human",
+          "kind": "live_chat",
+          "label": "Ask IRD staff",
+          "prompt": "I need help from an IRD officer about vehicle or driver licensing.",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "liquor-licence",
+      "title": "Liquor Licensing",
+      "triggers": [
+        "liquor licence",
+        "liquor license",
+        "alcohol licence",
+        "sell liquor",
+        "special liquor",
+        "bar licence",
+        "licencia de licores",
+        "licencia de alcohol",
+        "vender alcohol",
+        "licencia especial de licores",
+        "酒类执照",
+        "酒牌",
+        "售酒",
+        "特别酒类执照"
+      ],
+      "actions": [
+        {
+          "id": "liquor-apply",
+          "kind": "quick_prompt",
+          "label": "Apply for a liquor licence",
+          "prompt": "Walk me through applying for a liquor licence and show the relevant form.",
+          "keywords": [
+            "apply",
+            "application",
+            "new",
+            "solicitar",
+            "solicitud",
+            "nuevo",
+            "申请",
+            "新"
+          ]
+        },
+        {
+          "id": "liquor-renew",
+          "kind": "quick_prompt",
+          "label": "Renew a liquor licence",
+          "prompt": "How do I renew a liquor licence and what do I need?",
+          "keywords": [
+            "renew",
+            "renewal",
+            "renovar",
+            "renovación",
+            "续期",
+            "更新"
+          ]
+        },
+        {
+          "id": "liquor-special",
+          "kind": "quick_prompt",
+          "label": "Special liquor licence",
+          "prompt": "How do I apply for a Special Liquor Licence and which form should I use?",
+          "keywords": [
+            "special",
+            "event",
+            "temporary",
+            "especial",
+            "evento",
+            "temporal",
+            "特别",
+            "活动",
+            "临时"
+          ]
+        },
+        {
+          "id": "liquor-human",
+          "kind": "live_chat",
+          "label": "Ask IRD staff",
+          "prompt": "I need help from an IRD officer about a liquor licence.",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "title": "Payments & Account Questions",
+      "triggers": [
+        "pay tax",
+        "pay taxes",
+        "payment method",
+        "credit card",
+        "pay online",
+        "owe",
+        "balance",
+        "refund",
+        "receipt",
+        "penalty",
+        "pagar impuestos",
+        "método de pago",
+        "tarjeta de crédito",
+        "pagar en línea",
+        "saldo",
+        "reembolso",
+        "recibo",
+        "penalidad",
+        "缴税",
+        "付款方式",
+        "信用卡",
+        "在线付款",
+        "余额",
+        "退款",
+        "收据",
+        "罚款"
+      ],
+      "actions": [
+        {
+          "id": "payment-options",
+          "kind": "quick_prompt",
+          "label": "Show payment options",
+          "prompt": "What payment methods can I use with IRD and what should I have ready?",
+          "keywords": [
+            "payment method",
+            "how pay",
+            "pago",
+            "método",
+            "cómo pagar",
+            "付款方式",
+            "怎么付"
+          ]
+        },
+        {
+          "id": "payment-card",
+          "kind": "quick_prompt",
+          "label": "Pay by card",
+          "prompt": "How can I make a card payment to IRD and which authorization form may be needed?",
+          "keywords": [
+            "card",
+            "credit card",
+            "debit",
+            "tarjeta",
+            "crédito",
+            "débito",
+            "银行卡",
+            "信用卡"
+          ]
+        },
+        {
+          "id": "payment-receipt",
+          "kind": "quick_prompt",
+          "label": "Payment receipt help",
+          "prompt": "What should I do if I need help with an IRD payment receipt?",
+          "keywords": [
+            "receipt",
+            "proof",
+            "recibo",
+            "comprobante",
+            "收据",
+            "凭证"
+          ]
+        },
+        {
+          "id": "payment-directions",
+          "kind": "ird_directions",
+          "label": "Directions to IRD",
+          "prompt": "Show me directions to the Inland Revenue Department.",
+          "keywords": [
+            "cash",
+            "office",
+            "visit",
+            "efectivo",
+            "oficina",
+            "visitar",
+            "现金",
+            "办公室"
+          ]
+        },
+        {
+          "id": "payment-human",
+          "kind": "live_chat",
+          "label": "Ask about my account",
+          "prompt": "I need help from an IRD officer about an account-specific payment matter.",
+          "keywords": [
+            "my balance",
+            "owe",
+            "refund",
+            "account",
+            "mi saldo",
+            "debo",
+            "reembolso",
+            "cuenta",
+            "我的余额",
+            "我欠",
+            "退款",
+            "账户"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Forms & Applications",
+      "triggers": [
+        "which form",
+        "what form",
+        "form do i need",
+        "all forms",
+        "download form",
+        "fillable pdf",
+        "application form",
+        "qué formulario",
+        "cual formulario",
+        "qué formulario necesito",
+        "todos los formularios",
+        "descargar formulario",
+        "pdf rellenable",
+        "哪个表格",
+        "需要什么表格",
+        "所有表格",
+        "下载表格",
+        "可填写 pdf"
+      ],
+      "actions": [
+        {
+          "id": "forms-help",
+          "kind": "quick_prompt",
+          "label": "Help me choose a form",
+          "prompt": "Help me identify which IRD form I need. Ask me what I am trying to do.",
+          "keywords": [
+            "which",
+            "what form",
+            "need",
+            "qué",
+            "cual",
+            "necesito",
+            "哪个",
+            "需要"
+          ]
+        },
+        {
+          "id": "forms-all",
+          "kind": "all_forms",
+          "label": "Browse all forms",
+          "prompt": "Show me all available forms.",
+          "keywords": [
+            "all",
+            "browse",
+            "list",
+            "todos",
+            "ver",
+            "lista",
+            "所有",
+            "浏览",
+            "列表"
+          ]
+        },
+        {
+          "id": "forms-human",
+          "kind": "live_chat",
+          "label": "Ask IRD staff",
+          "prompt": "I need help choosing the correct IRD form.",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "contact-visit",
+      "title": "Contact & Visit IRD",
+      "triggers": [
+        "contact ird",
+        "office hours",
+        "where is ird",
+        "directions",
+        "location",
+        "telephone",
+        "phone number",
+        "email address",
+        "visit ird",
+        "contactar ird",
+        "horario de oficina",
+        "dónde está ird",
+        "direcciones",
+        "ubicación",
+        "teléfono",
+        "correo electrónico",
+        "visitar ird",
+        "联系 ird",
+        "办公时间",
+        "ird 在哪里",
+        "路线",
+        "位置",
+        "电话号码",
+        "电子邮件",
+        "前往 ird",
+        "ird open",
+        "ird close",
+        "what time ird",
+        "ird horario",
+        "ird abre",
+        "ird cierra",
+        "ird 几点",
+        "ird 开门",
+        "ird 关门"
+      ],
+      "actions": [
+        {
+          "id": "visit-directions",
+          "kind": "ird_directions",
+          "label": "Directions to IRD",
+          "prompt": "Show me directions to the Inland Revenue Department.",
+          "keywords": [
+            "where",
+            "direction",
+            "location",
+            "route",
+            "dónde",
+            "dirección",
+            "ubicación",
+            "ruta",
+            "哪里",
+            "路线",
+            "位置"
+          ]
+        },
+        {
+          "id": "visit-hours",
+          "kind": "quick_prompt",
+          "label": "Office hours",
+          "prompt": "What are IRD's current office hours?",
+          "keywords": [
+            "hours",
+            "open",
+            "close",
+            "horario",
+            "abre",
+            "cierra",
+            "时间",
+            "几点",
+            "营业"
+          ]
+        },
+        {
+          "id": "visit-contact",
+          "kind": "quick_prompt",
+          "label": "IRD phone and email",
+          "prompt": "What are IRD's current phone number and email address?",
+          "keywords": [
+            "phone",
+            "telephone",
+            "email",
+            "call",
+            "teléfono",
+            "correo",
+            "llamar",
+            "电话",
+            "邮件",
+            "联系"
+          ]
+        },
+        {
+          "id": "visit-human",
+          "kind": "live_chat",
+          "label": "Chat with IRD",
+          "prompt": "I would like to chat with an IRD officer.",
+          "keywords": [
+            "chat",
+            "staff",
+            "person",
+            "chat",
+            "personal",
+            "persona",
+            "聊天",
+            "工作人员",
+            "人工"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compliance",
+      "title": "Compliance & Good Standing",
+      "triggers": [
+        "good standing",
+        "tax clearance",
+        "compliance",
+        "certificate",
+        "objection",
+        "appeal",
+        "dispute",
+        "buena situación fiscal",
+        "cumplimiento",
+        "certificado",
+        "objeción",
+        "apelación",
+        "争议",
+        "异议",
+        "上诉",
+        "良好信誉",
+        "合规",
+        "证明"
+      ],
+      "actions": [
+        {
+          "id": "compliance-certificate",
+          "kind": "quick_prompt",
+          "label": "Certificate of Good Standing",
+          "prompt": "How do I apply for a Certificate of Good Standing and which form should I use?",
+          "keywords": [
+            "good standing",
+            "certificate",
+            "clearance",
+            "buena situación",
+            "certificado",
+            "信誉",
+            "证明",
+            "合规"
+          ]
+        },
+        {
+          "id": "compliance-objection",
+          "kind": "quick_prompt",
+          "label": "Objection or appeal",
+          "prompt": "Explain the IRD objection or appeal process and show any relevant form.",
+          "keywords": [
+            "object",
+            "objection",
+            "appeal",
+            "dispute",
+            "objeción",
+            "apelación",
+            "disputa",
+            "异议",
+            "上诉",
+            "争议"
+          ]
+        },
+        {
+          "id": "compliance-forms",
+          "kind": "quick_prompt",
+          "label": "Show related forms",
+          "prompt": "Show me the forms related to compliance, objections, appeals, or good standing.",
+          "keywords": [
+            "form",
+            "formulario",
+            "表格"
+          ]
+        },
+        {
+          "id": "compliance-human",
+          "kind": "live_chat",
+          "label": "Ask IRD staff",
+          "prompt": "I need help from an IRD officer about a compliance or dispute matter.",
+          "keywords": []
+        }
+      ]
+    }
+  ]
+}

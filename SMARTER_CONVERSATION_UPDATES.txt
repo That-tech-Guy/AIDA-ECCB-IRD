@@ -1,0 +1,10 @@
+A.I.D.A. Smarter Conversation Update
+
+- Query-first service classification: A.I.D.A. no longer lets words in its own answer (such as “form”) override the visitor’s actual service intent.
+- Multilingual intent recognition: English, Spanish and Simplified Chinese service terms now drive the same conversation pathways.
+- Query-specific next steps: GST registration/return/cancellation, property payment/objection/deadlines, business register/renew/close, vehicle renewal/transfer/registration/driver help, liquor licence variants, payment methods, office details and more are ranked from the visitor’s wording.
+- Suggested pathway headings are localized.
+- USL estimator, directions, end-of-chat transcript prompt and feedback survey are localized.
+- IRD staff handoff intake/status remains localized and now has a persistent visitor-facing End Staff Chat / Leave Queue control above the composer.
+- A subtle two-tone notification chime plays for new A.I.D.A./staff replies after the browser has received a user gesture. It stays silent while Voice Mode or spoken playback is active.
+- Mobile layout is tightened for <=560px and <=390px screens with smaller header controls, better message widths, full-width agent actions, responsive feature cards, and a compact staff-chat control.

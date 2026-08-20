@@ -1,0 +1,22 @@
+﻿timestamp,session_id,response_id,event_type,pathway_id,pathway_title,action_id,action_kind,action_label,intent_confidence,attention_signal
+2026-08-20T19:35:36.723693+00:00,e3a52aaf-e883-4eca-a4f5-573485077dc6,dee783d4-31b7-49ac-ac8b-8f4fe2ef86c1,assessment,payments,Payments & Account Questions,,,,0.5,unverified_or_account_limited
+2026-08-20T19:35:36.729124+00:00,e3a52aaf-e883-4eca-a4f5-573485077dc6,dee783d4-31b7-49ac-ac8b-8f4fe2ef86c1,suggested,payments,Payments & Account Questions,agent-human-handoff,live_chat,Ask IRD staff,0.5,unverified_or_account_limited
+2026-08-20T19:35:36.732646+00:00,e3a52aaf-e883-4eca-a4f5-573485077dc6,dee783d4-31b7-49ac-ac8b-8f4fe2ef86c1,suggested,payments,Payments & Account Questions,payment-options,quick_prompt,Show payment options,0.5,unverified_or_account_limited
+2026-08-20T19:35:36.737450+00:00,e3a52aaf-e883-4eca-a4f5-573485077dc6,dee783d4-31b7-49ac-ac8b-8f4fe2ef86c1,suggested,payments,Payments & Account Questions,payment-card,quick_prompt,Pay by card,0.5,unverified_or_account_limited
+2026-08-20T19:36:50.868297+00:00,8a774917-645d-4071-8070-ae53654248f0,38fd5f91-68fe-4558-90b9-4993d6a9b6f3,assessment,contact-visit,Contact & Visit IRD,,,,0.54,
+2026-08-20T19:36:50.871825+00:00,8a774917-645d-4071-8070-ae53654248f0,38fd5f91-68fe-4558-90b9-4993d6a9b6f3,suggested,contact-visit,Contact & Visit IRD,visit-directions,ird_directions,Directions to IRD,0.54,
+2026-08-20T19:36:50.876962+00:00,8a774917-645d-4071-8070-ae53654248f0,38fd5f91-68fe-4558-90b9-4993d6a9b6f3,suggested,contact-visit,Contact & Visit IRD,visit-hours,quick_prompt,Office hours,0.54,
+2026-08-20T19:36:50.882954+00:00,8a774917-645d-4071-8070-ae53654248f0,38fd5f91-68fe-4558-90b9-4993d6a9b6f3,suggested,contact-visit,Contact & Visit IRD,visit-contact,quick_prompt,IRD phone and email,0.54,
+2026-08-20T19:36:55.091815+00:00,8a774917-645d-4071-8070-ae53654248f0,38fd5f91-68fe-4558-90b9-4993d6a9b6f3,clicked,contact-visit,Contact & Visit IRD,visit-directions,ird_directions,Directions to IRD,0.54,
+2026-08-20T19:37:13.267697+00:00,8a774917-645d-4071-8070-ae53654248f0,b595b363-b08b-4567-9d9d-a32b5c696d7f,assessment,contact-visit,Contact & Visit IRD,,,,0.6,
+2026-08-20T19:37:13.274367+00:00,8a774917-645d-4071-8070-ae53654248f0,b595b363-b08b-4567-9d9d-a32b5c696d7f,suggested,contact-visit,Contact & Visit IRD,visit-directions,ird_directions,Directions to IRD,0.6,
+2026-08-20T19:37:13.280786+00:00,8a774917-645d-4071-8070-ae53654248f0,b595b363-b08b-4567-9d9d-a32b5c696d7f,suggested,contact-visit,Contact & Visit IRD,visit-hours,quick_prompt,Office hours,0.6,
+2026-08-20T19:37:13.286941+00:00,8a774917-645d-4071-8070-ae53654248f0,b595b363-b08b-4567-9d9d-a32b5c696d7f,suggested,contact-visit,Contact & Visit IRD,visit-contact,quick_prompt,IRD phone and email,0.6,
+2026-08-20T19:37:28.649372+00:00,8a774917-645d-4071-8070-ae53654248f0,2a0aee11-211c-4f7f-af5e-81ebf17d8ab7,assessment,contact-visit,Contact & Visit IRD,,,,0.6,
+2026-08-20T19:37:28.652920+00:00,8a774917-645d-4071-8070-ae53654248f0,2a0aee11-211c-4f7f-af5e-81ebf17d8ab7,suggested,contact-visit,Contact & Visit IRD,visit-contact,quick_prompt,IRD phone and email,0.6,
+2026-08-20T19:37:28.659831+00:00,8a774917-645d-4071-8070-ae53654248f0,2a0aee11-211c-4f7f-af5e-81ebf17d8ab7,suggested,contact-visit,Contact & Visit IRD,visit-directions,ird_directions,Directions to IRD,0.6,
+2026-08-20T19:37:28.665776+00:00,8a774917-645d-4071-8070-ae53654248f0,2a0aee11-211c-4f7f-af5e-81ebf17d8ab7,suggested,contact-visit,Contact & Visit IRD,visit-hours,quick_prompt,Office hours,0.6,
+2026-08-20T19:37:34.743410+00:00,8a774917-645d-4071-8070-ae53654248f0,81ecd981-c75c-47d0-93a1-2c92e8054674,assessment,contact-visit,Contact & Visit IRD,,,,0.6,
+2026-08-20T19:37:34.750474+00:00,8a774917-645d-4071-8070-ae53654248f0,81ecd981-c75c-47d0-93a1-2c92e8054674,suggested,contact-visit,Contact & Visit IRD,visit-directions,ird_directions,Directions to IRD,0.6,
+2026-08-20T19:37:34.757741+00:00,8a774917-645d-4071-8070-ae53654248f0,81ecd981-c75c-47d0-93a1-2c92e8054674,suggested,contact-visit,Contact & Visit IRD,visit-hours,quick_prompt,Office hours,0.6,
+2026-08-20T19:37:34.769804+00:00,8a774917-645d-4071-8070-ae53654248f0,81ecd981-c75c-47d0-93a1-2c92e8054674,suggested,contact-visit,Contact & Visit IRD,visit-contact,quick_prompt,IRD phone and email,0.6,

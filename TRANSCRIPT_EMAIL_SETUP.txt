@@ -1,0 +1,15 @@
+A.I.D.A. Transcript Email Setup — Flask
+
+The transcript-email feature is optional. Configure these server-side variables in .env for local development or in your hosting provider's environment settings:
+
+SMTP_HOST=
+SMTP_PORT=587
+SMTP_USERNAME=
+SMTP_PASSWORD=
+SMTP_FROM_EMAIL=
+SMTP_USE_SSL=false
+SMTP_USE_TLS=true
+
+Typical STARTTLS providers use port 587 with SMTP_USE_TLS=true and SMTP_USE_SSL=false. Providers using implicit SSL commonly use port 465 with SMTP_USE_SSL=true.
+
+The SMTP password is never sent to browser JavaScript. If email is unavailable, A.I.D.A. allows the visitor to skip the email copy and continue to the feedback survey.

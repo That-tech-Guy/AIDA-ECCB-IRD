@@ -1,0 +1,29 @@
+A.I.D.A. Added Features — Flask Version
+
+1. Universal Social Levy estimate
+--------------------------------
+The chatbot includes an interactive USL estimator based on the verified IRD knowledge in this project:
+- Employee: 3% of gross salary/wages when monthly earnings are over EC$2,000.
+- Employer match: 3% on remuneration up to EC$12,000 per month.
+- Self-employed: 6% of gross earnings when monthly earnings are over EC$2,000.
+
+The result is explicitly labelled as an estimate and keeps the existing IRD live-support handoff.
+
+2. Interactive IRD directions
+-----------------------------
+Visitors can use browser geolocation or type a starting location. The destination is:
+Inland Revenue Department, Former NBA Building, Ground Floor, The Valley, Anguilla.
+Office hours: Monday-Friday, 8:00 a.m.-3:00 p.m.
+
+For embedded Google Maps directions, set GOOGLE_MAPS_EMBED_API_KEY in .env locally or in the hosting environment. Without a key, A.I.D.A. still provides a route link.
+
+3. End-of-chat transcript email
+-------------------------------
+Visitors can request a copy of their visible chat before the existing survey appears. Configure SMTP_* values in .env locally or in the hosting environment. If SMTP is not configured, the rest of the chatbot continues to operate normally.
+
+4. Running the application
+--------------------------
+python app.py
+
+Production start command:
+gunicorn app:app

@@ -1,0 +1,68 @@
+A.I.D.A. — Agentic Conversation Features
+=========================================
+
+PURPOSE
+-------
+The agent layer makes A.I.D.A. behave more like an IRD service guide without
+pretending to have access to private taxpayer accounts or taking regulated
+account actions on behalf of a visitor.
+
+PUBLIC CHAT EXPERIENCE
+----------------------
+1. Service-pathway detection
+   A.I.D.A. recognises common IRD journeys including USL, GST, Property Tax,
+   business licensing, vehicle/driver licensing, liquor licensing, payments,
+   forms, contact/visit questions, and compliance/good standing.
+
+2. Conversation continuity
+   Short follow-up questions such as "what do I do next?" stay attached to the
+   active service pathway unless the visitor clearly changes topic.
+
+3. Suggested next-step buttons
+   Relevant replies can show up to three contextual actions. Examples include:
+   - Estimate my USL
+   - Show GST forms
+   - I want to object
+   - Renew a licence
+   - Transfer a vehicle
+   - Directions to IRD
+   - Ask IRD staff
+
+   The visitor can click one or simply choose "Not now" and continue typing.
+
+4. Smart human handoff
+   The staff-handoff action is promoted when A.I.D.A. detects:
+   - an explicit request for a human/officer;
+   - an account-specific balance/status/refund type question;
+   - an answer that reaches an unverified/account-access limitation; or
+   - visitor frustration indicating the automated conversation is unresolved.
+
+5. Existing features remain available
+   The agent actions reuse the existing Flask features rather than replacing
+   them: live IRD support, forms, USL estimator, directions, multilingual chat,
+   Gemini answers, voice features and surveys.
+
+STAFF / ADMIN EXPERIENCE
+------------------------
+The Admin Console now includes an Agent Intelligence section showing:
+- Guided responses
+- Number of next-step suggestions shown
+- Suggested-action click rate
+- Human-attention flags
+- Average pathway confidence
+- Live-support clicks
+- Top detected service pathways
+- Most-used suggested actions
+- Human-attention reasons
+- Recent anonymous orchestration activity
+
+DATA FILES
+----------
+data/conversation_pathways.json
+    Defines the supported service pathways, trigger phrases and safe actions.
+
+data/agent_events.csv
+    Stores anonymous pathway/action events for dashboard reporting.
+
+The agent event log stores pathway/action metadata and session/response IDs. It
+does not store taxpayer account details.

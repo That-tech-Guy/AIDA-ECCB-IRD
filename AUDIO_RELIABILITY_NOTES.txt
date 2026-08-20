@@ -1,0 +1,41 @@
+A.I.D.A. Audio Reliability Update
+================================
+
+WHY THIS UPDATE EXISTS
+----------------------
+Gemini TTS preview models can temporarily return 429/5xx responses during
+quota pressure or high shared demand. The application now treats these as
+recoverable audio-service failures instead of ending the user experience.
+
+LISTEN BUTTON
+-------------
+1. The primary model remains GEMINI_TTS_MODEL.
+2. Transient errors are retried with short backoff.
+3. If streaming cannot start, GEMINI_TTS_FALLBACK_MODEL is tried.
+4. Normal A.I.D.A. answers begin TTS prefetching in the background, allowing
+   many Listen clicks to start from a browser cache.
+5. The existing Flask process-local audio cache is preserved.
+
+VOICE MODE
+----------
+The default voice conversation is deliberately turn-based for reliability:
+
+  Visitor speech
+      -> browser speech recognition
+      -> /api/chat (same A.I.D.A. prompt, knowledge and agentic pathways)
+      -> assistant text appears in chat
+      -> /api/speech/stream using the configured A.I.D.A. voice
+      -> automatic return to listening
+
+This prevents an experimental Live WebSocket disconnect from terminating the
+voice experience and keeps the spoken personality aligned with the normal
+Listen button.
+
+CONFIGURATION
+-------------
+GEMINI_TTS_MODEL=gemini-3.1-flash-tts-preview
+GEMINI_TTS_FALLBACK_MODEL=gemini-2.5-flash-preview-tts
+GEMINI_TTS_VOICE=<your selected voice>
+AIDA_TTS_PREFETCH=true
+
+The fallback uses the same GEMINI_TTS_VOICE and A.I.D.A. performance prompt.
